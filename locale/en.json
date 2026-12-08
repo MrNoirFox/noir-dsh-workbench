@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "noir Workbench",
+    "description": "All UI in one plugin: browse skills, notes and AGENTS, see call statistics, and use the balance, notes and skill overlays (each can be toggled in settings).",
+    "detail": "docs/DETAIL.md"
+  }
+}

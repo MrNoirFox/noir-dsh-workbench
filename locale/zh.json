@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "noir 工作台",
+    "description": "一个插件提供全部界面：侧栏「工作台」里浏览技能 / 笔记 / AGENTS 并查看调用统计；余额、笔记、Skill 三个浮窗也在这里，可在设置里逐个开关。",
+    "detail": "docs/DETAIL.md"
+  }
+}

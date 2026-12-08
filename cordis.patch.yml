@@ -1,0 +1,6 @@
+# noir-dsh-workbench —— DSH bundle patch
+#
+# id 是 Loader 条目的身份，name 是包名；包由 profile 的模块解析找到。
+- insert:
+    - id: noir-dsh-workbench
+      name: noir-dsh-workbench
